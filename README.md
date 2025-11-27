@@ -1,9 +1,9 @@
-## student-result-management-system
+# student-result-management-system
 
 This is a simple Java console application where a user can add, view, update, and delete student records.
 The project uses Oracle Database (JDBC) for storing data.
 
-# Features:
+## Features:
 
 - Add a new student
 - View student details
@@ -11,14 +11,14 @@ The project uses Oracle Database (JDBC) for storing data.
 - Delete a student
 - Oracle database connection using JDBC
 
-# Technologies Used
+## Technologies Used
 
 - Java
 - Oracle Database XE
 - JDBC (ojdbc17.jar)
 - IntelliJ IDEA
 
-# Project Structure:
+## Project Structure:
 
 src/
 │── db/
@@ -32,7 +32,7 @@ src/
 │
 └── Main.java
 
-# Database Setup
+## Database Setup
 
 Before running the project, create this table:
 
@@ -43,19 +43,19 @@ CREATE TABLE students (
     marks NUMBER
 );
 
-# Update username and password in DBconnection.java
+## Update username and password in DBconnection.java
 
 private static final String USER = "username";    
 private static final String PASS = "password";  
 
-How to Run the Project
+## How to Run the Project
 
 - Install Oracle Database XE
 - Add ojdbc17.jar to your project libraries
 - Update database credentials
 - Run Main.java
 
-# Sample Menu Output
+## Sample Menu Output
 
 === Student Result Management System ===
 1. Add Student
@@ -65,7 +65,7 @@ How to Run the Project
 5. Exit
 Enter Choice:
 
-# About This Project
+## About This Project
 
 This is a beginner-friendly Java project made to understand:
 
